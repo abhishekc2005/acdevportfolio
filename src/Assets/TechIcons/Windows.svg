@@ -1,0 +1,13 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width="24"
+  height="24"
+  aria-label="Windows"
+  role="img"
+>
+  <path
+    fill="#0078D6"
+    d="M1 4.5 10 3v8H1V4.5zm11-1.7 11-1.8V11H12V2.8zM1 13h9v8l-9-1.5V13zm11 0h11v9.7l-11-1.9V13z"
+  />
+</svg>
