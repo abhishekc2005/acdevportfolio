@@ -55,7 +55,7 @@ function Projects() {
               imgPath={itzo}
               isBlog={false}
               title="ItzoFood"
-              description="Built a live full-stack MERN platform with six modules, including Food Delivery, Quick Commerce and HRMS/EMS(workforce management), as part of my work at Appzeto,Designed a unified, scalable architecture serving multiple product lines under a single platform,Integrated Redis for performance, Firebase for notifications and Cloudinary for media management."
+              description="Built a live full-stack MERN platform with six modules, including Food Delivery, Quick Commerce and HRMS/EMS(workforce management), as part of my work at Appzeto,Designed a unified, scalable architecture serving multiple product lines under a single platform,Integrated Redis for performance, Firebase for notifications and Cloudinary for media management.this is a part of my work at appzeto indore, the live website has real users with live restaurants and sellers and the playstore web app has 100 plus downloads and also available on apple store, the itzo business aims to compete with market monopolies and expand services to local cities and villages in india by onbording their existing restaurants"
               ghLink="https://github.com/Armylover2002/itzo"
               demoLink="https://itzofood.com/"
             />
@@ -66,7 +66,7 @@ function Projects() {
               imgPath={atc}
               isBlog={false}
               title="Avika Trading Company"
-              description="Built a live business website for avika trading company which delivers premium quality natural honey products,with a fully functional contact system for customer enquiries and bulk orders.Built using react6 js and typescript and emailjs"
+              description="Built a live business website for avika trading company which delivers premium quality natural honey products,with a fully functional contact system for customer enquiries and bulk orders.Built using reactjs and typescript and emailjs.The website is being used by the business to share details with their customers and receive orders and easy contact and communication"
               ghLink="https://github.com/abhishekc2005/Avika-Trading-Company"
               demoLink="https://avikatradingcompany.vercel.app/"
             />
@@ -77,7 +77,7 @@ function Projects() {
               imgPath={gii}
               isBlog={false}
               title="Global Indians Info"
-              description="Built a live digital media platform for the global indian community designed especially for NRIs , to deliver news, stories and insights and community driven content , writers can publish articles on NRI news , lifestyle , business , culture and careers delivered in a magazine style experience, built using nextjs and typescript and mysql and docker."
+              description="Built a live digital media platform for the global indian community designed especially for NRIs , to deliver news, stories and insights and community driven content , writers can publish articles on NRI news , lifestyle , business , culture and careers delivered in a magazine style experience, built using nextjs and typescript and mysql and docker.This webiste was built by me as part of my remote internship at a uk based foreign startup-PrabishaConsultingCompanyUk,London"
               ghLink="https://github.com/abhishekc2005/globalindiansinfo"
               demoLink="https://globalindiansinfo.com/"
             />
