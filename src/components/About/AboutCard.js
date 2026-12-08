@@ -11,10 +11,10 @@ function AboutCard() {
             Hi everyone! I’m <span className="purple">Abhishek Choudhary</span>{" "}
             from <span className="purple">Indore, India</span>.
             <br />
-            I’m currently a{" "}
-            <span className="purple">student</span> at{" "}
-            <span className="purple">Ips Academy Indore</span>.
-            <br />I am pursuing Bachelor of technology(BTech) in{" "}
+            I have done graduation from {" "}
+            <span className="purple">IPS Academy</span>{" "}
+            <span className="purple">Indore</span>.
+            <br />Pursued Bachelor of technology(BTech) in{" "}
             <span className="purple">CSE AI-ML</span> from{" "}
             <span className="purple">IPS Academy Indore</span>.
             <br />
@@ -25,7 +25,7 @@ function AboutCard() {
 
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Sports🏏⚽
+              <ImPointRight /> Playing Chess & Sports🏏⚽
             </li>
             <li className="about-activity">
               <ImPointRight /> Listening to Music 🎧

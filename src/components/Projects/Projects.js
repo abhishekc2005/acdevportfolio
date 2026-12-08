@@ -6,6 +6,9 @@ import leaf from "../../Assets/Projects/leaf.png";
 
 import editor from "../../Assets/Projects/codeEditor.png";
 import chatify from "../../Assets/Projects/chatify.png";
+import indoc from "../../Assets/Projects/indoc.png";
+import crai from "../../Assets/Projects/crai.png";
+import itzo from "../../Assets/Projects/itzo.png";
 
 import bitsOfCode from "../../Assets/Projects/blog.png";
 import itask from "../../Assets/Projects/itask.png";
@@ -22,7 +25,42 @@ function Projects() {
         <p style={{ color: "white" }}>
           Here are a few projects I've worked on recently.
         </p>
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+         <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={indoc}
+              isBlog={false}
+              title="InDoc"
+              description="Built a full-stack AI SaaS application with a RAG pipeline over      user-uploaded PDFs (up to 32MB), generating structured LLM summaries with LangChain and OpenAI GPT-4o. Improved reliability with exponential-backoff retries and an automatic Gemini fallback on OpenAI rate limits.Integrated Clerk authentication, Stripe subscription billing, UploadThing file handling and PostgreSQL storage with Next.js server actions."
+              ghLink="https://github.com/abhishekc2005/InDoc"
+              demoLink="https://indoc-eight.vercel.app/"
+            />
+          </Col>
+
+           <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={crai}
+              isBlog={false}
+              title="CodeReviewAI"
+              description="Developed a full-stack AI code review platform that checks multiple programming languages for bugs, security issues,performance bottlenecks and edge cases using LLM integration.Built GitHub repository analysis and AI code correction, with syntax-highlighted editing and before-and-after comparison.Implemented JWT authentication (bcrypt, HTTP-only cookies), time-limited password reset via Resend and per-user AI usage limits."
+              ghLink="https://github.com/abhishekc2005/CodeReviewAI"
+              demoLink="https://codereviewai-pi.vercel.app/"
+            />
+          </Col>
+
+           <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={itzo}
+              isBlog={false}
+              title="ItzoFood"
+              description="Built a live full-stack MERN platform with six modules, including Food Delivery, Quick Commerce and HRMS/EMS(workforce management), as part of my work at Appzeto,Designed a unified, scalable architecture serving multiple product lines under a single platform,Integrated Redis for performance, Firebase for notifications and Cloudinary for media management."
+              ghLink="https://github.com/Armylover2002/itzo"
+              demoLink="https://itzofood.com/"
+            />
+          </Col>
+
+
+       
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={chatify}
@@ -31,6 +69,28 @@ function Projects() {
               description="A creator-focused crowdfunding platform built with Next.js and NextAuth (GitHub OAuth). Features a personalized creator dashboard to manage profiles and funding, secure payments via Razorpay, and reliable data storage using MongoDB, all wrapped in a clean, responsive UI."
               ghLink="https://github.com/abhishekc2005/FundCup"
               demoLink="https://fundcup.vercel.app/"
+            />
+          </Col>
+
+            <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={leaf}
+              isBlog={false}
+              title="PassOp"
+              description="Developed a full-stack MERN password manager enabling users to securely store,edit,delete and copy credentials. Built responsive frontend using React(Vite) and Tailwind CSS with real-time feedback via React Toastify. Designed RESTful APIs using Express.js and integrated MongoDb Atlas for persistent data storage."
+              ghLink="https://github.com/abhishekc2005/PassOp-Client"
+              demoLink="https://pass-op-client.vercel.app/"
+            />
+          </Col>
+
+           <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={portfolio}
+              isBlog={false}
+              title="Personal Portfolio Website"
+              description="A React + Bootstrap powered personal portfolio showcasing my work, resume, projects, certifications, GitHub activity, and contact links in a clean, responsive layout."
+              ghLink="https://github.com/abhishekc2005/acdevportfolio"
+              demoLink="https://acdevportfolio.vercel.app/"
             />
           </Col>
 
@@ -56,16 +116,7 @@ function Projects() {
             />
           </Col>
 
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={leaf}
-              isBlog={false}
-              title="PassOp"
-              description="Developed a full-stack MERN password manager enabling users to securely store,edit,delete and copy credentials. Built responsive frontend using React(Vite) and Tailwind CSS with real-time feedback via React Toastify. Designed RESTful APIs using Express.js and integrated MongoDb Atlas for persistent data storage."
-              ghLink="https://github.com/abhishekc2005/PassOp-Client"
-              demoLink="https://pass-op-client.vercel.app/"
-            />
-          </Col>
+        
 
            <Col md={4} className="project-card">
             <ProjectCard
@@ -78,16 +129,7 @@ function Projects() {
             />
           </Col>
 
-            <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={portfolio}
-              isBlog={false}
-              title="Personal Portfolio Website"
-              description="A React + Bootstrap powered personal portfolio showcasing my work, resume, projects, certifications, GitHub activity, and contact links in a clean, responsive layout."
-              ghLink="https://github.com/abhishekc2005/acdevportfolio"
-              demoLink="https://acdevportfolio.vercel.app/"
-            />
-          </Col>
+           
 
         </Row>
       </Container>
